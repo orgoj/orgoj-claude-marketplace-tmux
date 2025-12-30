@@ -5,6 +5,22 @@ All notable changes to this marketplace will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.1.0] - 2025-12-30
+
+### Changed
+- **Refactored basic skill** - Simplified SKILL.md from 340 to 124 lines
+- Focus on interactive CLI usage, not automation patterns
+- Removed advanced automation patterns (already in references)
+- Removed multi-session management (see patterns.md)
+- Removed complex error handling patterns (see troubleshooting.md)
+- Kept: session naming, core commands, basic workflow, debugging
+
+### Note
+Advanced automation patterns remain available in reference files:
+- `cli-automation.md` - Polling, timeouts, process monitoring
+- `patterns.md` - Multi-session, verification patterns
+- `troubleshooting.md` - Error handling, debugging
+
 ## [1.0.0] - 2025-12-30
 
 ### Added
