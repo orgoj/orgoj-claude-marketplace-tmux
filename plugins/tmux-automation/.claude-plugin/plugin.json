@@ -1,0 +1,13 @@
+{
+  "name": "tmux-automation",
+  "version": "1.0.0",
+  "description": "Tmux automation for interactive CLI commands, TUI testing, and terminal agent workflows",
+  "author": {
+    "name": "Michael Heca",
+    "email": "michael.heca@gmail.com"
+  },
+  "homepage": "https://github.com/orgoj/orgoj-claude-marketplace-tmux",
+  "repository": "https://github.com/orgoj/orgoj-claude-marketplace-tmux",
+  "license": "MIT",
+  "keywords": ["tmux", "automation", "testing", "cli", "tui", "terminal"]
+}
