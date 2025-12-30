@@ -37,7 +37,7 @@ Tmux automation skill with command and agent for terminal workflows.
 - **Command**: `/tmux` - Quick skill invocation
 - **Agent**: `tmux-automation` - Automated workflow execution
 
-**Version:** 1.0.0
+**Version:** 1.1.0
 
 ## Features
 
@@ -115,7 +115,7 @@ MIT License - see [LICENSE](LICENSE) for details.
 
 See [CHANGELOG.md](CHANGELOG.md) for detailed version history.
 
-**Current version:** 1.0.0 (2025-12-30)
+**Current version:** 1.1.0 (2025-12-30)
 
 ## Links
 

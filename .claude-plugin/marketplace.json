@@ -6,7 +6,7 @@
   },
   "metadata": {
     "description": "Tmux automation marketplace for testing TUI applications and automating interactive CLI commands",
-    "version": "1.0.0"
+    "version": "1.1.0"
   },
   "plugins": [
     {
