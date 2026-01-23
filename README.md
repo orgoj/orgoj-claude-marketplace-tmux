@@ -37,7 +37,7 @@ Tmux automation skill with command and agent for terminal workflows.
 - **Command**: `/tmux` - Quick skill invocation
 - **Agent**: `tmux-automation` - Automated workflow execution
 
-**Version:** 1.1.0
+**Version:** 1.1.1
 
 ## Features
 
@@ -92,7 +92,7 @@ echo "htop running"
 /plugin marketplace add /home/michael/work/ai/CLAUDE/marketplaces/orgoj-claude-marketplace-tmux
 
 # Install plugin
-/plugin install tmux-automation@tmux-dev
+/plugin install tmux-automation@tmux-automation
 
 # Restart Claude Code
 
@@ -100,7 +100,7 @@ echo "htop running"
 # Test: Agent responds to tmux automation requests
 
 # Clean up
-/plugin uninstall tmux-automation@tmux-dev
+/plugin uninstall tmux-automation@tmux-automation
 ```
 
 ## Author
@@ -115,7 +115,7 @@ MIT License - see [LICENSE](LICENSE) for details.
 
 See [CHANGELOG.md](CHANGELOG.md) for detailed version history.
 
-**Current version:** 1.1.0 (2025-12-30)
+**Current version:** 1.1.1 (2026-01-23)
 
 ## Links
 

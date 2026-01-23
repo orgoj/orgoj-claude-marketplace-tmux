@@ -5,6 +5,15 @@ All notable changes to this marketplace will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.1.1] - 2026-01-23
+
+### Fixed
+- **Marketplace naming** - Changed marketplace name from "tmux" to "tmux-automation" to match plugin name and eliminate double-colon display in skill list
+- **Skill description compliance** - Removed workflow summary from description, now focuses only on triggering conditions per superpowers:writing-skills CSO guidelines
+
+### Changed
+- Improved skill description per Claude Search Optimization best practices
+
 ## [1.1.0] - 2025-12-30
 
 ### Changed

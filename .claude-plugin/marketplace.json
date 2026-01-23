@@ -1,12 +1,12 @@
 {
-  "name": "tmux",
+  "name": "tmux-automation",
   "owner": {
     "name": "Michael Heca",
     "url": "https://github.com/orgoj/orgoj-claude-marketplace-tmux"
   },
   "metadata": {
     "description": "Tmux automation marketplace for testing TUI applications and automating interactive CLI commands",
-    "version": "1.1.0"
+    "version": "1.1.1"
   },
   "plugins": [
     {

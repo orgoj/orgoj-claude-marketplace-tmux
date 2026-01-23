@@ -1,6 +1,6 @@
 ---
 name: tmux-automation
-description: Use when automating interactive CLI commands, testing TUI applications, or running terminal agents - provides tmux session management, command automation (send-keys), output capture (capture-pane), and verification patterns. Use for: (1) TUI application testing, (2) Interactive CLI workflows, (3) Long-running process automation, (4) Terminal agent control
+description: Use when you need to interact with terminal programs programmatically (TUI applications like htop/vim, interactive CLI prompts, long-running processes) or when simple Bash commands can't handle interactivity
 ---
 
 # Tmux for Interactive CLI
